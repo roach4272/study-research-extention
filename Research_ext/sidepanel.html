@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Research Assistant</title>
+  <link rel="stylesheet" href="sidepanel.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div class="container">
+    <header class="header">
+      <h2>Research Assistant</h2>
+    </header>
+
+    <section class="actions">
+      <select id="operationSelect">
+        <option value="summarize">Summarize</option>
+        <option value="analyze">Analyze</option>
+        <option value="explain">Explain</option>
+        <option value="translate">Translate</option>
+        <option value="keywords">Extract Keywords</option>
+        <option value="rewrite">Rewrite</option>
+      </select>
+      <button id="runBtn">Run</button>
+    </section>
+
+    <section class="notes glass-card">
+      <h3>Research Notes</h3>
+      <textarea id="notes" placeholder="Write your thoughts here..."></textarea>
+      <div class="note-actions">
+        <button id="saveNotesBtn">Save</button>
+        <button id="downloadNotesBtn">Export</button>
+      </div>
+    </section>
+
+    <section id="results" class="results glass-card">
+      <p class="placeholder">Your results will appear here.</p>
+    </section>
+  </div>
+  
+  <script src="sidepanel.js"></script>
+</body>
+</html>
